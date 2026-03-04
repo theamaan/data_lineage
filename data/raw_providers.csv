@@ -1,0 +1,9 @@
+provider_id,provider_name,specialty,npi_number,tax_id,address,city,state,zip_code,network_status,effective_date
+PRV-101,Dr. Alan Bennett,Internal Medicine,1234567890,TAX-001,"100 Medical Dr",Los Angeles,CA,90210,in_network,2022-01-01
+PRV-102,Dr. Carmen Reyes,Family Medicine,2345678901,TAX-002,"200 Health Ave",Dallas,TX,75001,in_network,2022-03-15
+PRV-103,Dr. Samuel Lee,Endocrinology,3456789012,TAX-003,"300 Wellness Blvd",Miami,FL,33101,in_network,2022-06-01
+PRV-104,Dr. Priya Patel,Cardiology,4567890123,TAX-004,"400 Heart Ln",New York,NY,10001,in_network,2022-01-01
+PRV-105,Dr. James O'Connor,Orthopedics,5678901234,TAX-005,"500 Bone St",Los Angeles,CA,90211,out_of_network,2022-09-01
+PRV-106,Dr. Rachel Kim,General Practice,6789012345,TAX-006,"600 Care Rd",Houston,TX,75002,in_network,2023-01-01
+PRV-107,Dr. Marcus Johnson,Pulmonology,7890123456,TAX-007,"700 Lung Way",Orlando,FL,33102,in_network,2023-04-01
+PRV-108,Dr. Sofia Rodriguez,Dermatology,8901234567,TAX-008,"800 Skin Ave",San Diego,CA,90212,out_of_network,2023-06-15

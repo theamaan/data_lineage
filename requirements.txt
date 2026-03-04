@@ -1,0 +1,17 @@
+# ── Open-Source Dependencies ──────────────────────────────────
+
+# All 100% free. No paid APIs. No premium licenses.
+ 
+sqlglot>=20.0.0          # SQL parsing & column-level lineage
+
+networkx>=3.0            # Graph traversal & impact analysis
+
+pandas>=2.0.0            # Data handling
+
+streamlit>=1.30.0        # Dashboard UI
+
+graphviz>=0.20           # Lineage visualization
+
+requests>=2.31.0         # For Ollama API calls (optional)
+
+ 

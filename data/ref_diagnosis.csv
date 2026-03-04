@@ -1,0 +1,11 @@
+diagnosis_code,diagnosis_description,category,chronic_flag
+E11.9,Type 2 diabetes mellitus without complications,Endocrine,1
+J06.9,Acute upper respiratory infection unspecified,Respiratory,0
+M54.5,Low back pain,Musculoskeletal,1
+E78.5,Hyperlipidemia unspecified,Metabolic,1
+I10,Essential hypertension,Cardiovascular,1
+M79.3,Panniculitis unspecified,Musculoskeletal,0
+Z23,Encounter for immunization,Preventive,0
+J45.20,Mild intermittent asthma uncomplicated,Respiratory,1
+K21.0,Gastro-esophageal reflux disease with esophagitis,Digestive,1
+F41.1,Generalized anxiety disorder, Mental Health,1
